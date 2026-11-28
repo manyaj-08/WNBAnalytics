@@ -32,7 +32,20 @@ java -cp out Main
 ```
 
 ## Example Run
-(paste real input and output from your terminal in a code block, plus a few valid names to try: Angel Reese, Gabby Williams, Allisha Gray)
+=== WNBAnalytics ===
+1. Look up a player
+2. Compare two players
+3. Quit
+4. Rank players
+   Choose an option: 2
+   Enter the first player's name (or 'back' to return to the menu): Gabby Williams
+   Enter the second player's name (or 'back' to return to the menu): Rhyne Howard
+
+Stat             Gabby Williams             Rhyne Howard               Leader
+Points/game      19.6                       14.1                       Gabby Williams
+True shooting %  45.0                       49.7                       Rhyne Howard
+Effective FG %   37.8                       43.5                       Rhyne Howard
+
 
 ## Data Note
 Stats are 2026 WNBA Finals per-game averages for ATL and GSV players, rounded to one decimal place. Percentages for players with very few shot attempts are approximate.
