@@ -4,7 +4,7 @@ public class StatCalculator {
     public static double trueShootingPct(Player p) {
         BoxScoreLine s = p.getStats();
         double shootingPossessions = 2 * (s.getFgAttempted() + 0.44 * s.getFtAttempted());
-        if (shootingPossessions == 0) return 0.0; // player never shot; avoid dividing by zero
+        if (shootingPossessions == 0) return 0.0; //player never shot to avoid dividing by zero
         return s.getPointsPerGame() / shootingPossessions * 100;
     }
 
