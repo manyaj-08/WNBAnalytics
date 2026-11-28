@@ -32,6 +32,8 @@ java -cp out Main
 ```
 
 ## Example Run
+
+```
 === WNBAnalytics ===
 1. Look up a player
 2. Compare two players
@@ -45,6 +47,7 @@ Stat             Gabby Williams             Rhyne Howard               Leader
 Points/game      19.6                       14.1                       Gabby Williams
 True shooting %  45.0                       49.7                       Rhyne Howard
 Effective FG %   37.8                       43.5                       Rhyne Howard
+```
 
 
 ## Data Note
