@@ -70,3 +70,7 @@ Stats are 2026 WNBA Finals per-game averages for ATL and GSV players, rounded to
 - Player Efficiency Rating?
 - Filter by team or by a minutes threshold, some other stat
 - Write player or comparison results to a CSV file instead
+
+## Video Walkthrough Link
+https://youtu.be/H-WcSgBxCsI
+
